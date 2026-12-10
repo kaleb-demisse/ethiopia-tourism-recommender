@@ -1,0 +1,55 @@
+{
+  "total_reviews": 840,
+  "mean_rating": 4.9107,
+  "mean_vader_compound": 0.925,
+  "sentiment_distribution": {
+    "Positive": 827,
+    "Negative": 10,
+    "Neutral": 3
+  },
+  "seasonal_breakdown": [
+    {
+      "visit_season": "Dry Peak (Bega)",
+      "review_count": 384,
+      "mean_rating": 4.8958,
+      "mean_vader_compound": 0.9208,
+      "negative_pct": 1.5625
+    },
+    {
+      "visit_season": "Rainy (Kiremt)",
+      "review_count": 251,
+      "mean_rating": 4.9243,
+      "mean_vader_compound": 0.9301,
+      "negative_pct": 0.7968
+    },
+    {
+      "visit_season": "Small Rains (Belg)",
+      "review_count": 205,
+      "mean_rating": 4.922,
+      "mean_vader_compound": 0.9268,
+      "negative_pct": 0.9756
+    }
+  ],
+  "top_countries": {
+    "United States": 146,
+    "United Kingdom": 89,
+    "Germany": 53,
+    "Italy": 40,
+    "Canada": 33,
+    "Spain": 25,
+    "France": 25,
+    "Kenya": 24,
+    "United Arab Emirates": 21,
+    "Switzerland": 19,
+    "Australia": 19,
+    "Poland": 18
+  },
+  "demographics": {
+    "35-50 years of age": 274,
+    "50-65 years of age": 235,
+    "20-35 years of age": 177,
+    "65+ years of age": 87,
+    "Unspecified": 64,
+    "under20 years of age": 3
+  }
+}

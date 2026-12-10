@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+# Generated reports, slides, and document build scripts (kept local only)
+report/
+
+# Raw contributor-linked scrapes and intermediate GPS/author files (re-creatable via 01-04)
+data/raw/*.json
+data/raw/ethiopia_visitor_checkins.csv
+data/raw/ethiopia_safaribookings_reviews.csv
+data/processed/visitor_checkins_matched.csv
+data/processed/reviews_sentiment_analyzed.csv

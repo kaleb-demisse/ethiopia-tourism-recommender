@@ -1,0 +1,77 @@
+{
+  "n_visitors_clustered": 226,
+  "min_pois_per_visitor": 3,
+  "k": 4,
+  "silhouette_score": 0.2151,
+  "categories": [
+    "Culinary & Dining",
+    "Cultural & Scenic",
+    "Historical & Heritage",
+    "Hospitality & Lodges",
+    "Markets & Handicrafts",
+    "Nature & Adventure",
+    "Religious & Spiritual"
+  ],
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "persona_label": "Lodge & Retreat Leisure Visitor",
+      "visitor_count": 67,
+      "visitor_share_pct": 29.6,
+      "centroid": {
+        "Culinary & Dining": 0.0245,
+        "Cultural & Scenic": 0.0328,
+        "Historical & Heritage": 0.3534,
+        "Hospitality & Lodges": 0.6495,
+        "Markets & Handicrafts": 0.1437,
+        "Nature & Adventure": 0.2704,
+        "Religious & Spiritual": 0.2861
+      }
+    },
+    {
+      "cluster_id": 1,
+      "persona_label": "Dedicated Ecotourism Naturalist",
+      "visitor_count": 58,
+      "visitor_share_pct": 25.7,
+      "centroid": {
+        "Culinary & Dining": 0.0413,
+        "Cultural & Scenic": 0.0146,
+        "Historical & Heritage": 0.0345,
+        "Hospitality & Lodges": 0.4052,
+        "Markets & Handicrafts": 0.0292,
+        "Nature & Adventure": 0.7777,
+        "Religious & Spiritual": 0.0421
+      }
+    },
+    {
+      "cluster_id": 2,
+      "persona_label": "Culinary & City Culture Traveler",
+      "visitor_count": 53,
+      "visitor_share_pct": 23.5,
+      "centroid": {
+        "Culinary & Dining": 0.4651,
+        "Cultural & Scenic": 0.0268,
+        "Historical & Heritage": 0.3644,
+        "Hospitality & Lodges": 0.4151,
+        "Markets & Handicrafts": 0.1357,
+        "Nature & Adventure": 0.3843,
+        "Religious & Spiritual": 0.2602
+      }
+    },
+    {
+      "cluster_id": 3,
+      "persona_label": "Cultural Heritage & History Seeker",
+      "visitor_count": 48,
+      "visitor_share_pct": 21.2,
+      "centroid": {
+        "Culinary & Dining": 0.0602,
+        "Cultural & Scenic": 0.0,
+        "Historical & Heritage": 0.7432,
+        "Hospitality & Lodges": 0.2564,
+        "Markets & Handicrafts": 0.0,
+        "Nature & Adventure": 0.4312,
+        "Religious & Spiritual": 0.0816
+      }
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "dataset_summary": {
+    "total_pois": 1773,
+    "core_users": 169,
+    "core_pois": 421,
+    "core_interactions": 2284,
+    "train_interactions": 1820,
+    "test_interactions": 464,
+    "selected_svd_k": 16,
+    "selected_svd_reg": 0.08,
+    "hybrid_cbf_weight": 0.25,
+    "selected_rank_weights_wrmf_cbf_svd": [
+      0.5,
+      0.3,
+      0.2
+    ]
+  },
+  "rating_prediction": {
+    "Global Mean": {
+      "RMSE": 1.0559,
+      "MAE": 0.8643
+    },
+    "Item Mean": {
+      "RMSE": 1.0827,
+      "MAE": 0.8562
+    },
+    "User Mean": {
+      "RMSE": 0.9683,
+      "MAE": 0.764
+    },
+    "Item-KNN (Cosine)": {
+      "RMSE": 1.1124,
+      "MAE": 0.8414
+    },
+    "Biased SVD (SGD)": {
+      "RMSE": 0.9412,
+      "MAE": 0.7381
+    },
+    "Hybrid (SVD + CBF)": {
+      "RMSE": 0.9157,
+      "MAE": 0.7295
+    }
+  },
+  "rating_multiseed_10_splits": {
+    "Global Mean": {
+      "RMSE_mean": 1.1076,
+      "RMSE_sd": 0.0368,
+      "MAE_mean": 0.8942,
+      "MAE_sd": 0.023
+    },
+    "Item Mean": {
+      "RMSE_mean": 1.1603,
+      "RMSE_sd": 0.0391,
+      "MAE_mean": 0.8989,
+      "MAE_sd": 0.0299
+    },
+    "User Mean": {
+      "RMSE_mean": 1.0214,
+      "RMSE_sd": 0.0293,
+      "MAE_mean": 0.7911,
+      "MAE_sd": 0.0215
+    },
+    "Item-KNN (Cosine)": {
+      "RMSE_mean": 1.0899,
+      "RMSE_sd": 0.0306,
+      "MAE_mean": 0.821,
+      "MAE_sd": 0.0249
+    },
+    "Biased SVD (SGD)": {
+      "RMSE_mean": 0.9885,
+      "RMSE_sd": 0.0308,
+      "MAE_mean": 0.7533,
+      "MAE_sd": 0.0178
+    },
+    "Hybrid (SVD + CBF)": {
+      "RMSE_mean": 0.9707,
+      "RMSE_sd": 0.0279,
+      "MAE_mean": 0.7531,
+      "MAE_sd": 0.0179
+    }
+  },
+  "topk_ranking": {
+    "User Mean / Random": {
+      "HR@10": 0.0473,
+      "Precision@10": 0.0053,
+      "Recall@10": 0.0194,
+      "NDCG@10": 0.0098,
+      "MRR": 0.0122,
+      "Coverage_Pct": 3.33
+    },
+    "Popularity Baseline": {
+      "HR@10": 0.3018,
+      "Precision@10": 0.0462,
+      "Recall@10": 0.1674,
+      "NDCG@10": 0.1242,
+      "MRR": 0.1498,
+      "Coverage_Pct": 6.89
+    },
+    "Nearest-POI (Geo)": {
+      "HR@10": 0.4852,
+      "Precision@10": 0.0704,
+      "Recall@10": 0.2811,
+      "NDCG@10": 0.172,
+      "MRR": 0.1676,
+      "Coverage_Pct": 73.87
+    },
+    "Near + Pop (Geo)": {
+      "HR@10": 0.4793,
+      "Precision@10": 0.0663,
+      "Recall@10": 0.2781,
+      "NDCG@10": 0.2008,
+      "MRR": 0.2403,
+      "Coverage_Pct": 52.02
+    },
+    "Content-Based (TF-IDF)": {
+      "HR@10": 0.3136,
+      "Precision@10": 0.0438,
+      "Recall@10": 0.1669,
+      "NDCG@10": 0.1069,
+      "MRR": 0.1182,
+      "Coverage_Pct": 63.9
+    },
+    "Biased SVD (SGD)": {
+      "HR@10": 0.0888,
+      "Precision@10": 0.0118,
+      "Recall@10": 0.0291,
+      "NDCG@10": 0.0185,
+      "MRR": 0.0308,
+      "Coverage_Pct": 9.5
+    },
+    "WRMF (Implicit ALS)": {
+      "HR@10": 0.4911,
+      "Precision@10": 0.087,
+      "Recall@10": 0.3006,
+      "NDCG@10": 0.2399,
+      "MRR": 0.3157,
+      "Coverage_Pct": 54.16
+    },
+    "Hybrid (WRMF + CBF + SVD)": {
+      "HR@10": 0.503,
+      "Precision@10": 0.0864,
+      "Recall@10": 0.307,
+      "NDCG@10": 0.2254,
+      "MRR": 0.2739,
+      "Coverage_Pct": 57.72
+    }
+  },
+  "multiseed_10_splits": {
+    "summary": {
+      "User Mean / Random": {
+        "HR@10_mean": 0.0692,
+        "HR@10_sd": 0.024,
+        "NDCG@10_mean": 0.0148,
+        "NDCG@10_sd": 0.0052,
+        "MRR_mean": 0.0187,
+        "Coverage_Pct_mean": 3.11
+      },
+      "Popularity Baseline": {
+        "HR@10_mean": 0.2876,
+        "HR@10_sd": 0.0179,
+        "NDCG@10_mean": 0.1157,
+        "NDCG@10_sd": 0.0126,
+        "MRR_mean": 0.1461,
+        "Coverage_Pct_mean": 6.58
+      },
+      "Nearest-POI (Geo)": {
+        "HR@10_mean": 0.4468,
+        "HR@10_sd": 0.0143,
+        "NDCG@10_mean": 0.1686,
+        "NDCG@10_sd": 0.0108,
+        "MRR_mean": 0.1811,
+        "Coverage_Pct_mean": 71.47
+      },
+      "Near + Pop (Geo)": {
+        "HR@10_mean": 0.4503,
+        "HR@10_sd": 0.0265,
+        "NDCG@10_mean": 0.1857,
+        "NDCG@10_sd": 0.0157,
+        "MRR_mean": 0.2132,
+        "Coverage_Pct_mean": 51.4
+      },
+      "Content-Based (TF-IDF)": {
+        "HR@10_mean": 0.3556,
+        "HR@10_sd": 0.0267,
+        "NDCG@10_mean": 0.11,
+        "NDCG@10_sd": 0.0107,
+        "MRR_mean": 0.1218,
+        "Coverage_Pct_mean": 61.57
+      },
+      "Biased SVD (SGD)": {
+        "HR@10_mean": 0.0958,
+        "HR@10_sd": 0.0228,
+        "NDCG@10_mean": 0.0222,
+        "NDCG@10_sd": 0.0066,
+        "MRR_mean": 0.0337,
+        "Coverage_Pct_mean": 10.09
+      },
+      "WRMF (Implicit ALS)": {
+        "HR@10_mean": 0.4947,
+        "HR@10_sd": 0.0312,
+        "NDCG@10_mean": 0.2201,
+        "NDCG@10_sd": 0.0185,
+        "MRR_mean": 0.2726,
+        "Coverage_Pct_mean": 54.49
+      },
+      "Hybrid (WRMF + CBF + SVD)": {
+        "HR@10_mean": 0.5041,
+        "HR@10_sd": 0.0266,
+        "NDCG@10_mean": 0.2256,
+        "NDCG@10_sd": 0.0131,
+        "MRR_mean": 0.282,
+        "Coverage_Pct_mean": 58.83
+      }
+    },
+    "hybrid_minus_wrmf_hr10": [
+      0.0355,
+      0.0177,
+      -0.0296,
+      0.0177,
+      0.0415,
+      -0.0119,
+      0.0236,
+      0.0,
+      0.0118,
+      -0.0118
+    ],
+    "wrmf_minus_nearest_hr10": [
+      0.0473,
+      0.0651,
+      0.0473,
+      0.0296,
+      -0.0415,
+      0.0651,
+      0.0829,
+      0.0532,
+      0.0533,
+      0.0769
+    ],
+    "hybrid_vs_wrmf_wins_losses_ties": [
+      6,
+      3,
+      1
+    ]
+  },
+  "temporal_split": {
+    "train_interactions": 1820,
+    "test_interactions": 464,
+    "topk_ranking": {
+      "User Mean / Random": {
+        "HR@10": 0.0828,
+        "Precision@10": 0.0089,
+        "Recall@10": 0.026,
+        "NDCG@10": 0.0192,
+        "MRR": 0.035,
+        "Coverage_Pct": 3.56
+      },
+      "Popularity Baseline": {
+        "HR@10": 0.2189,
+        "Precision@10": 0.0325,
+        "Recall@10": 0.1169,
+        "NDCG@10": 0.0801,
+        "MRR": 0.0895,
+        "Coverage_Pct": 7.13
+      },
+      "Nearest-POI (Geo)": {
+        "HR@10": 0.3077,
+        "Precision@10": 0.0402,
+        "Recall@10": 0.2068,
+        "NDCG@10": 0.132,
+        "MRR": 0.1328,
+        "Coverage_Pct": 74.11
+      },
+      "Near + Pop (Geo)": {
+        "HR@10": 0.2485,
+        "Precision@10": 0.0325,
+        "Recall@10": 0.1862,
+        "NDCG@10": 0.1156,
+        "MRR": 0.1035,
+        "Coverage_Pct": 53.92
+      },
+      "Content-Based (TF-IDF)": {
+        "HR@10": 0.2426,
+        "Precision@10": 0.0308,
+        "Recall@10": 0.1398,
+        "NDCG@10": 0.0814,
+        "MRR": 0.0845,
+        "Coverage_Pct": 61.05
+      },
+      "Biased SVD (SGD)": {
+        "HR@10": 0.0888,
+        "Precision@10": 0.0107,
+        "Recall@10": 0.0298,
+        "NDCG@10": 0.0182,
+        "MRR": 0.025,
+        "Coverage_Pct": 8.08
+      },
+      "WRMF (Implicit ALS)": {
+        "HR@10": 0.3669,
+        "Precision@10": 0.0485,
+        "Recall@10": 0.2094,
+        "NDCG@10": 0.1364,
+        "MRR": 0.1601,
+        "Coverage_Pct": 57.96
+      },
+      "Hybrid (WRMF + CBF + SVD)": {
+        "HR@10": 0.3787,
+        "Precision@10": 0.0485,
+        "Recall@10": 0.2173,
+        "NDCG@10": 0.1368,
+        "MRR": 0.1512,
+        "Coverage_Pct": 57.96
+      }
+    }
+  },
+  "radius_sensitivity": {
+    "<=15km": {
+      "max_dist_km": 15.0,
+      "users": 169,
+      "pois": 421,
+      "interactions": 2284,
+      "HR@10_mean_pct": {
+        "User Mean / Random": 6.9,
+        "Popularity Baseline": 28.8,
+        "Nearest-POI (Geo)": 44.7,
+        "Near + Pop (Geo)": 45.0,
+        "Content-Based (TF-IDF)": 35.6,
+        "Biased SVD (SGD)": 9.6,
+        "WRMF (Implicit ALS)": 49.5,
+        "Hybrid (WRMF + CBF + SVD)": 50.4
+      },
+      "HR@10_sd_pct": {
+        "User Mean / Random": 2.4,
+        "Popularity Baseline": 1.8,
+        "Nearest-POI (Geo)": 1.4,
+        "Near + Pop (Geo)": 2.7,
+        "Content-Based (TF-IDF)": 2.7,
+        "Biased SVD (SGD)": 2.3,
+        "WRMF (Implicit ALS)": 3.1,
+        "Hybrid (WRMF + CBF + SVD)": 2.7
+      }
+    },
+    "<=3km": {
+      "max_dist_km": 3.0,
+      "users": 112,
+      "pois": 255,
+      "interactions": 1117,
+      "HR@10_mean_pct": {
+        "User Mean / Random": 7.9,
+        "Popularity Baseline": 21.6,
+        "Nearest-POI (Geo)": 43.7,
+        "Near + Pop (Geo)": 39.6,
+        "Content-Based (TF-IDF)": 26.6,
+        "Biased SVD (SGD)": 13.5,
+        "WRMF (Implicit ALS)": 40.8,
+        "Hybrid (WRMF + CBF + SVD)": 40.1
+      },
+      "HR@10_sd_pct": {
+        "User Mean / Random": 2.0,
+        "Popularity Baseline": 3.9,
+        "Nearest-POI (Geo)": 2.6,
+        "Near + Pop (Geo)": 1.6,
+        "Content-Based (TF-IDF)": 2.3,
+        "Biased SVD (SGD)": 2.7,
+        "WRMF (Implicit ALS)": 3.9,
+        "Hybrid (WRMF + CBF + SVD)": 3.2
+      }
+    },
+    "<=1km": {
+      "max_dist_km": 1.0,
+      "users": 79,
+      "pois": 196,
+      "interactions": 741,
+      "HR@10_mean_pct": {
+        "User Mean / Random": 9.5,
+        "Popularity Baseline": 18.1,
+        "Nearest-POI (Geo)": 52.0,
+        "Near + Pop (Geo)": 42.3,
+        "Content-Based (TF-IDF)": 29.5,
+        "Biased SVD (SGD)": 12.9,
+        "WRMF (Implicit ALS)": 38.0,
+        "Hybrid (WRMF + CBF + SVD)": 39.7
+      },
+      "HR@10_sd_pct": {
+        "User Mean / Random": 4.3,
+        "Popularity Baseline": 4.1,
+        "Nearest-POI (Geo)": 4.8,
+        "Near + Pop (Geo)": 4.3,
+        "Content-Based (TF-IDF)": 6.3,
+        "Biased SVD (SGD)": 2.9,
+        "WRMF (Implicit ALS)": 3.4,
+        "Hybrid (WRMF + CBF + SVD)": 4.1
+      }
+    }
+  }
+}

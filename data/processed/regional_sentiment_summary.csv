@@ -1,0 +1,16 @@
+destination,review_mentions,mean_rating,mean_vader_compound,positive_pct,negative_pct
+General Ethiopia,478,4.897,0.9115,97.9,1.5
+Lalibela,170,4.935,0.942,98.8,1.2
+Addis Ababa,155,4.884,0.9211,98.1,1.9
+Danakil Depression,92,4.913,0.9374,98.9,1.1
+Omo Valley,80,4.938,0.9492,98.8,1.2
+Gondar,58,4.931,0.9444,98.3,1.7
+Simien Mountains,54,4.907,0.9405,98.1,1.9
+Bahir Dar,25,5.0,0.9876,100.0,0.0
+Bale Mountains,24,4.958,0.9759,100.0,0.0
+Axum,22,5.0,0.9708,100.0,0.0
+Harar,18,4.889,0.9336,100.0,0.0
+Hawassa,7,5.0,0.9943,100.0,0.0
+Arba Minch,7,5.0,0.9892,100.0,0.0
+Awash National Park,6,5.0,0.9848,100.0,0.0
+Tiya,2,5.0,0.9518,100.0,0.0

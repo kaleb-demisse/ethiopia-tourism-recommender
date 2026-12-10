@@ -1,0 +1,23 @@
+{
+  "total_raw_checkins": 21340,
+  "all_unique_pairs": 3207,
+  "all_unique_visitors": 632,
+  "all_visited_pois": 739,
+  "core_min_user_pois": 4,
+  "core_min_poi_users": 2,
+  "core_interactions": 2284,
+  "core_users": 169,
+  "core_pois": 421,
+  "core_sparsity": 0.9679,
+  "core_rating_mean": 1.9496,
+  "core_rating_std": 1.1197,
+  "engagement_cap_98pct": 49.22,
+  "mean_match_dist_km": 3.596,
+  "dist_within_0_5km_pct": 31.9,
+  "dist_within_1km_pct": 42.0,
+  "dist_within_5km_pct": 69.4,
+  "source_pair_counts": {
+    "iNaturalist": 1878,
+    "WikimediaCommons": 406
+  }
+}
